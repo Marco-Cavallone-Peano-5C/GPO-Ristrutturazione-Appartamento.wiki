@@ -15,4 +15,4 @@ Il progetto consiste nel ristrutturare un appartamento di proprietà in possesso
 * Sostituire le attuali persiane con serrande elettriche
 * Installare le zanzariere in tutte le finestre
 * Nella camera da letto togliere le piastrelle e montare un parquet
-
+* Installare in tutta la casa il riscaldamento a pavimento
