@@ -20,4 +20,7 @@ Il progetto consiste nel ristrutturare un appartamento di proprietà in possesso
 
 **Obiettivi**
 1. Avere un corridoio ampio che collega la camera da letto con il bagno
-2. Nella camera da letto ci deve essere abbastanza spazio per una scrivania ad angolo
+2. Nella camera da letto ci deve essere abbastanza spazio per la scrivania ad angolo
+3. Nel primo bagno montare una vasca, mentre nel secondo montare una doccia
+4. Nella camera da letto installare un condizionature da 9000 btu
+5. Nel soggiorno installare una stufa a pellet con uno scarico esterno
