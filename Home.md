@@ -16,3 +16,8 @@ Il progetto consiste nel ristrutturare un appartamento di proprietà in possesso
 * Installare le zanzariere in tutte le finestre
 * Nella camera da letto togliere le piastrelle e montare un parquet
 * Installare in tutta la casa il riscaldamento a pavimento
+***
+
+**Obiettivi**
+1. Avere un corridoio ampio che collega la camera da letto con il bagno
+2. Nella camera da letto ci deve essere abbastanza spazio per una scrivania ad angolo
