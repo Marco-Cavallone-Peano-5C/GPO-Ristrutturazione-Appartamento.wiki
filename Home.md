@@ -11,7 +11,7 @@ Il progetto consiste nel ristrutturare un appartamento di proprietà in possesso
 ***
 
 ## **Risultati Attesi**
-* Le pareti di casa devono essere di colore bianco
+* Demolire le pareti attuali e costruirne nuove di colore bianco
 * Togliere la stanza degli ospiti e realizzare un bagno aggiuntivo
 * Aggiungere e dipingere le ringhiere mancanti ai balconi
 * Sostituire le attuali persiane con serrande elettriche
