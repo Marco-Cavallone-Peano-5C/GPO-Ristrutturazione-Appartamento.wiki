@@ -47,4 +47,6 @@ Stakeholders (persone coinvolte nel progetto)
 * Azienda Edile: Azienda S.A.S. s.r.l.
 * Finanziatori: Me medesimo, genitori.
 * Disturbanti: Condomini del piano inferiore.
-* Permessi: Provincia, Comune, Condominio
+* Permessi: Provincia, Comune, Condominio.
+
+***
