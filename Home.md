@@ -32,7 +32,7 @@ R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta s
 T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
 
 ***
-
+**Obiettivi personali**
 1. Avere un corridoio ampio che collega la camera da letto con il bagno
 2. Nella camera da letto ci deve essere abbastanza spazio per la scrivania ad angolo
 3. Nel primo bagno montare una vasca, mentre nel secondo montare una doccia
