@@ -1,16 +1,16 @@
-### **Project Charter**
+# **Project Charter**
 
 _Autore:_ > Marco Cavallone
 
 _Nome Progetto:_ > Ristrutturazione di un appartamento
 
 ***
-# **Descrizione del progetto**
+## **Descrizione del progetto**
 
 Il progetto consiste nel ristrutturare un appartamento di proprietà in possesso dal sig. Cavallone Marco, situato in via Emilio Brusa 36, Torino (10149). L'obiettivo principale del progetto consiste nel rendere abitabile l'appartamento entro il 5 Dicembre 2019, per essere già pronto per il trasloco.
 ***
 
-**Risultati Attesi**
+## **Risultati Attesi**
 * Le pareti di casa devono essere di colore bianco
 * Togliere la stanza degli ospiti e realizzare un bagno aggiuntivo
 * Aggiungere e dipingere le ringhiere mancanti ai balconi
@@ -19,7 +19,7 @@ Il progetto consiste nel ristrutturare un appartamento di proprietà in possesso
 * Nella camera da letto togliere le piastrelle e montare un parquet
 * Installare in tutta la casa il riscaldamento a pavimento
 ***
-**Obiettivi specifici del progetto secondo lo standard S.M.A.R.T**
+## **Obiettivi specifici del progetto secondo lo standard S.M.A.R.T**
 
 S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
 
@@ -32,7 +32,7 @@ R = Realistic (Realistico) Prima di impiegare, tempo, risorse e denaro, valuta s
 T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prevede tutta una serie di step di verifica, che implichino precise relazioni tra le varie attività necessarie al suo compimento.
 
 ***
-**Obiettivi personali**
+## **Obiettivi personali**
 1. Avere un corridoio ampio che collega la camera da letto con il bagno
 2. Nella camera da letto ci deve essere abbastanza spazio per la scrivania ad angolo
 3. Nel primo bagno montare una vasca, mentre nel secondo montare una doccia
@@ -40,7 +40,7 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 5. Nel soggiorno installare una stufa a pellet con uno scarico esterno
 
 ***
-**Stakeholders (persone coinvolte nel progetto)**
+## **Stakeholders (persone coinvolte nel progetto)**
 * Project Mananger: Me medesimo.
 * Committente: Me medesimo.
 * Architetto: Studio S.A.S.
