@@ -17,7 +17,7 @@ Il progetto consiste nel ristrutturare un appartamento di proprietà in possesso
 * Nella camera da letto togliere le piastrelle e montare un parquet
 * Installare in tutta la casa il riscaldamento a pavimento
 ***
-Obiettivi specifici del progetto secondo lo standard S.M.A.R.T
+**Obiettivi specifici del progetto secondo lo standard S.M.A.R.T**
 
 S = Specific (Specifico) Un obiettivo deve essere definito e tangibile, ed esprimere chiaramente cosa, come e perché lo vuoi ottenere;
 
