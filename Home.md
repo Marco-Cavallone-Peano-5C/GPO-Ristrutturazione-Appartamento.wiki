@@ -50,4 +50,4 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 * Permessi: Provincia, Comune, Condominio.
 
 ***
-## **Ambito di progetto (Work Breakdown Structure)
+## **Ambito di progetto (Work Breakdown Structure)**
