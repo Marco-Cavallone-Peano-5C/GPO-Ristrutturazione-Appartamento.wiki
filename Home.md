@@ -51,4 +51,4 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 
 ***
 ## **Ambito di progetto (Work Breakdown Structure)**
-![WBS](https://imgur.com/a/NoE1g2I).
+![WBS](http://i.imgur.com/jWp3ouU.png).
