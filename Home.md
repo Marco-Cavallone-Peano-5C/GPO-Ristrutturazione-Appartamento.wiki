@@ -44,7 +44,7 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 * Project Mananger: Me medesimo.
 * Committente: Me medesimo.
 * Architetto: Studio S.A.S.
-* Azienda Edile: Azienda S.A.S. s.r.l.
+* Azienda Edile: EdilNord s.r.l.
 * Finanziatori: Me medesimo, genitori.
 * Disturbanti: Condomini del piano inferiore.
 * Permessi: Provincia, Comune, Condominio.
