@@ -40,7 +40,7 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 5. Nel soggiorno installare una stufa a pellet con uno scarico esterno
 
 ***
-Stakeholders (persone coinvolte nel progetto)
+**Stakeholders (persone coinvolte nel progetto)**
 * Project Mananger: Me medesimo.
 * Committente: Me medesimo.
 * Architetto: Studio S.A.S.
