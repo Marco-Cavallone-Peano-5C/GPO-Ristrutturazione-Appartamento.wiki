@@ -1,7 +1,9 @@
 **Project Charter**
 
 _Autore:_ > Marco Cavallone
+
 _Nome Progetto:_ > Ristrutturazione di un appartamento
+
 ***
 **Descrizione del progetto**
 
