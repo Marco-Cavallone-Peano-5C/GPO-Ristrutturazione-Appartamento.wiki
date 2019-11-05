@@ -51,5 +51,8 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 
 ***
 ## **Ambito di progetto (Work Breakdown Structure)**
-L'ambito del progetto (Scope in inglese), definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
+L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
 ![WBS](https://i.imgur.com/UN5Qx3a.png)
+
+***
+## **Gantt (Piano Temporale del progetto)**
