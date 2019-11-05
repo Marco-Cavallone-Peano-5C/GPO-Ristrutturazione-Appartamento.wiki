@@ -47,7 +47,7 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 * Azienda Edile: EdilNord s.r.l.
 * Finanziatori: Me medesimo, genitori.
 * Disturbanti: Condomini del piano inferiore.
-* Permessi: Provincia, Comune, Condominio.
+* Permessi: Comune, Condominio.
 
 ***
 ## **Ambito di progetto (Work Breakdown Structure)**
