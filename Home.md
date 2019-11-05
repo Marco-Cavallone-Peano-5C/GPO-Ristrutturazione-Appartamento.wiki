@@ -52,6 +52,7 @@ T = Time-Based (Temporizzabile) Ogni obiettivo è legato ad una scadenza, e prev
 ***
 ## **Ambito di progetto (Work Breakdown Structure)**
 L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' escluso dal progetto. Questo e' utile per enfatizzare e dichiarare nero su bianco i confini del progetto in modo che siano chiari a chiunque legga il documento, e quindi in primis, agli attori del progetto.
+La WBS (Work Breakdown Structure) è una scomposizione gerarchica dei ruoli e responsabilitá di un progetto, al fine di renderlo più immediato. La WBS inoltre, serve a suddividere un problema "grande" in tanti più piccoli, per agevolarne il progetto.
 ![WBS](https://i.imgur.com/UN5Qx3a.png)
 
 ***
