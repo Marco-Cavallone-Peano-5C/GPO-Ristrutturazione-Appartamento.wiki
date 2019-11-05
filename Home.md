@@ -71,3 +71,22 @@ Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo
 Partendo dalle attività analizzate precedentemente, posso fare una stima sui costi che comprenderanno tutto il progetto.
 Download file Excel: [Download](https://www.mediafire.com/file/41u690yh50bufcc/Costi_Progetto.xlsx/file)
 ![Costi](https://i.imgur.com/sXQubpn.png)
+
+***
+## **Verifica dell'avanzamento dei Lavori**
+* Infine, come illustrato precedentemente nel Grafico di Gantt, per garantire il corretto andamento del progetto si devono identificare delle **Milestones**.
+* Proposte all'Architetto
+* Scelta del Progetto
+* Richiesta permessi comunali e condominiali
+* Acquisto cucina
+* Acquisto mobili
+* Acquisto Accessori/Arredabili
+* Versamento Dem.
+* Installazione Pavimento e Parquet
+* Installazione Riscaldamento a Pavimento
+* Installazione Zanzariere
+* Installazione Serrande Elettriche
+* Installazione Ringhiere
+* Realizzazione Impianto Elettrico
+* Installazione Climatizzatore
+* Installazione Stufa + Scarico Esterno
