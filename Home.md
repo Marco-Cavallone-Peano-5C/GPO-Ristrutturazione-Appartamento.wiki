@@ -56,4 +56,4 @@ L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' e
 
 ***
 ## **Gantt (Piano Temporale del progetto)**
-![GANTT](http://i.imgur.com/InNQC6Rg.png)
+![GANTT](https://i.imgur.com/InNQC6Rg.png)
