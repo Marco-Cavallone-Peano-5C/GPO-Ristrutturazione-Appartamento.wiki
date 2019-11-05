@@ -57,3 +57,9 @@ L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' e
 ***
 ## **Gantt (Piano Temporale del progetto)**
 ![GANTT](https://i.imgur.com/O0stR6ir.png)
+
+***
+## **Analisi dei Rischi (Imprevisti)**
+* Con il passare del tempo potrei accorgermi di non aver pensato subito a tutto e quindi i costi e i tempi potrebbero salire maggiormente.
+* L'Architetto o l'Azienda Edile potrebbero avere anche loro degli imprevisti e quindi si allungherebbero i tempi di realizzazione del progetto.
+* Un altro rischio potrebbe essere legato all'incomprensione dell'Architetto o della Azienda Edile: la comunicazione è **importantissima** quando si realizza un progetto.
