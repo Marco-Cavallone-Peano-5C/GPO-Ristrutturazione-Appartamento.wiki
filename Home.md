@@ -69,4 +69,5 @@ Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo
 ***
 ## **Piano dei Costi**
 Partendo dalle attività analizzate precedentemente, posso fare una stima sui costi che comprenderanno tutto il progetto.
+Download file Excel: [Download](https://www.mediafire.com/file/41u690yh50bufcc/Costi_Progetto.xlsx/file)
 ![Costi](https://i.imgur.com/sXQubpn.png)
