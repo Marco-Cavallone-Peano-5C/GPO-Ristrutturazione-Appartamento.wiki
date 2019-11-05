@@ -69,3 +69,4 @@ Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo
 ***
 ## **Piano dei Costi**
 Partendo dalle attività analizzate precedentemente, posso fare una stima sui costi che comprenderanno tutto il progetto.
+![Costi](https://i.imgur.com/sXQubpn.png)
