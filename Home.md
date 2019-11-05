@@ -57,6 +57,7 @@ L'ambito del progetto, definisce tutto cio' che e' incluso e tutto cio' che e' e
 ***
 ## **Gantt (Piano Temporale del progetto)**
 ![GANTT](https://i.imgur.com/O0stR6ir.png)
+Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo passo grazie alle task e alle milestones.
 
 ***
 ## **Analisi dei Rischi (Imprevisti)**
