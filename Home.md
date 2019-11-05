@@ -65,3 +65,7 @@ Il grafico rappresenta tutte le diverse fasi del progetto, illustrate passo dopo
 * Con il passare del tempo potrei accorgermi di non aver pensato subito a tutto e quindi sia i costi e i tempi potrebbero salire maggiormente.
 * L'Architetto o l'Azienda Edile potrebbero avere anche loro degli imprevisti e quindi si allungherebbero i tempi di realizzazione del progetto.
 * Un altro rischio potrebbe essere legato all'incomprensione dell'Architetto o della Azienda Edile: la comunicazione è **importantissima** quando si realizza un progetto.
+
+***
+## **Piano dei Costi**
+Partendo dalle attività analizzate precedentemente, posso fare una stima sui costi che comprenderanno tutto il progetto.
