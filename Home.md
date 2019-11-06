@@ -74,7 +74,7 @@ Download file Excel: [Download](https://www.mediafire.com/file/41u690yh50bufcc/C
 
 ***
 ## **Verifica dell'avanzamento dei Lavori**
-* Infine, come illustrato precedentemente nel Grafico di Gantt, per garantire il corretto andamento del progetto si devono identificare delle **Milestones**.
+Infine, come illustrato precedentemente nel Grafico di Gantt, per garantire il corretto andamento del progetto si devono identificare delle **Milestones**.
 * Proposte all'Architetto
 * Scelta del Progetto
 * Richiesta permessi comunali e condominiali
